@@ -1,7 +1,7 @@
 # Master Planning Tool MVP - No-Code Development Plan
 
 ## Project Overview
-A comprehensive project management tool built using no-code platforms to collect project information and generate standardized documents for all phases of project execution.
+A comprehensive project management tool built using no-code platforms to collect project information and generate standardized documents for all phases of project execution. The project information will be built into an appropriate AI Model to build the categories and parameters of the documentation for pre-population.
 
 ## Target Users
 - Project Managers
@@ -22,12 +22,20 @@ A comprehensive project management tool built using no-code platforms to collect
 10. **Lessons Learned**
 11. **Document Templates & Export**
 
+## AI-Powered Features
+- **Intelligent Document Pre-population**: AI analyzes project data to automatically generate appropriate categories and parameters for documentation
+- **Smart Risk Assessment**: AI identifies additional risks and suggests mitigation strategies based on project type and scope
+- **Automated WBS Generation**: AI creates work breakdown structures tailored to project requirements
+- **Project Summary Generation**: AI provides comprehensive project overviews and recommendations
+- **Template Customization**: AI adapts document templates based on project characteristics and industry best practices
+
 ## Technology Stack (No-Code)
 - **Primary Platform**: Airtable
 - **Document Generation**: Google Docs + Airtable Integration
 - **Automation**: Zapier
 - **Visual Design**: Canva
 - **Data Export**: Airtable + Google Sheets
+- **AI Integration**: OpenAI GPT-4 + Python API Integration
 
 ## Development Timeline (8 Weeks, 20 hrs/week)
 
@@ -49,6 +57,8 @@ A comprehensive project management tool built using no-code platforms to collect
 - [ ] Cost tracking
 - [ ] Document generation
 - [ ] Export capabilities
+- [ ] AI integration setup and testing
+- [ ] AI-powered template generation
 
 ### Week 7-8: Polish & Handoff
 - [ ] User interface improvements
@@ -59,6 +69,15 @@ A comprehensive project management tool built using no-code platforms to collect
 ```
 master-planning-tool/
 ├── README.md                    # This file
+├── ai-integration/             # AI-powered document generation
+│   ├── ai_service.py          # Core AI service for template generation
+│   ├── airtable_ai_integration.py # Airtable AI integration
+│   ├── config.py              # Configuration management
+│   ├── main.py                # Demo and CLI interface
+│   ├── test_integration.py    # Integration testing
+│   ├── requirements.txt       # Python dependencies
+│   ├── env.example           # Environment variables template
+│   └── README.md             # AI integration documentation
 ├── setup/
 │   ├── airtable-setup.md       # Airtable configuration guide
 │   ├── template-import.md      # How to import existing templates
@@ -90,4 +109,31 @@ master-planning-tool/
 2. Set up Airtable account
 3. Begin Week 1-2 foundation work
 4. Import existing templates
-5. Build core data structure 
+5. Build core data structure
+
+## Getting Started with AI Integration
+
+The AI integration module provides intelligent document generation capabilities. To get started:
+
+1. **Install Dependencies**:
+   ```bash
+   cd ai-integration
+   pip install -r requirements.txt
+   ```
+
+2. **Configure Environment**:
+   - Copy `env.example` to `.env`
+   - Add your OpenAI API key
+   - Configure Airtable credentials (optional)
+
+3. **Test the Integration**:
+   ```bash
+   python test_integration.py
+   ```
+
+4. **Run Demo**:
+   ```bash
+   python main.py --demo
+   ```
+
+For detailed documentation, see `ai-integration/README.md`. 

@@ -1,0 +1,59 @@
+# AI Integration Requirements for Master Planning Tool
+
+# Core AI and API dependencies
+openai>=1.0.0
+requests>=2.31.0
+
+# Data processing and manipulation
+pandas>=2.0.0
+numpy>=1.24.0
+
+# JSON and configuration handling
+python-dotenv>=1.0.0
+pyyaml>=6.0
+
+# Date and time handling
+python-dateutil>=2.8.0
+
+# Logging and monitoring
+structlog>=23.0.0
+
+# Type hints and validation
+pydantic>=2.0.0
+typing-extensions>=4.5.0
+
+# Document generation (optional)
+python-docx>=0.8.11
+reportlab>=4.0.0
+
+# Excel handling (optional)
+openpyxl>=3.1.0
+xlsxwriter>=3.1.0
+
+# CSV handling
+csvkit>=1.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-mock>=3.11.0
+
+# Development tools
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.5.0
+
+# Async support (optional)
+aiohttp>=3.8.0
+asyncio-mqtt>=0.11.0
+
+# Database support (optional)
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+
+# Web framework (optional, for API endpoints)
+fastapi>=0.100.0
+uvicorn>=0.23.0
+
+# Environment and configuration
+python-decouple>=3.8
+configparser>=5.3.0 
